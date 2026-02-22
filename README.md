@@ -191,7 +191,11 @@ The app will be available at: **`http://localhost:3000`**
 }
 ```
 
-> **Important:** Change the `Jwt:Key` to a long, random secret before deploying to production.
+> **Important:** Change the `Jwt:Key` to a long, random secret before deploying to production. For production, use environment variables:
+> ```bash
+> export ASPNETCORE_Jwt__Key="your-actual-secret-key"
+> ```
+> This overrides the value in `appsettings.json` without committing secrets to Git.
 
 ### Frontend — `frontend/.env.local` (optional)
 
